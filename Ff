@@ -1,0 +1,11 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local KICK_DELAY = 120 -- دقيقتين (120 ثانية)
+local KICK_REASON = "alt accounts is not supported"
+
+task.delay(KICK_DELAY, function()
+	if player then
+		player:Kick(KICK_REASON)
+	end
+end)
